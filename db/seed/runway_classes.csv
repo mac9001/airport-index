@@ -1,0 +1,5 @@
+id,name,sort_order,description
+super-long,"Super-Long (4,000 m+)",1,"Runways reaching 4,000 meters or longer engineered for fully loaded ultra-long-haul widebodies, hot-and-high desert density altitude, or extreme mountain plateaus."
+heavy-widebody,"Heavy Widebody (3,200–3,999 m)",2,"Intercontinental runways between 3,200 and 3,999 meters capable of sustaining continuous Airbus A380, Boeing 777, and 747 freighter operations."
+standard-jet,"Standard Jet (2,400–3,199 m)",3,"Workhorse commercial jet runways between 2,400 and 3,199 meters serving high-frequency narrowbody fleets and medium-to-long-haul twinjets."
+short-stol,"Short / STOL (<2,400 m)",4,"Runways under 2,400 meters requiring specialized short-field aircraft, steep approach certification, weight restrictions, or custom pilot training."
