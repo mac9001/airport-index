@@ -1,0 +1,6 @@
+id,name,sort_order,description
+pioneer,Pioneer (Pre-1945),1,"Historic airfields founded during the biplane, airmail, and early DC-3 era that evolved into enduring metropolitan hubs or iconic mountain strips."
+jet-age,Jet Age (1945–1969),2,"Postwar civil gateways and modern terminal complexes constructed for the arrival of the Boeing 707, Douglas DC-8, and first-generation jetliners."
+widebody-era,Widebody Era (1970–1994),3,"Large-footprint greenfield and offshore airports engineered around Boeing 747 capacity, hub-and-spoke banks, and parallel instrument runways."
+mega-hub-era,Mega-Hub Era (1995–2014),4,"Turn-of-the-century architectural mega-hubs combining glass concourses, automated people movers, intermodal rail links, and multi-runway throughput."
+next-gen,Next-Gen (2015–present),5,"Twenty-first-century greenfield super-hubs built from scratch with radial concourses, digital towers, and capacity designed beyond 100 million passengers."

@@ -1,0 +1,57 @@
+id,name,iso2,region_id
+ae,United Arab Emirates,AE,middle-east
+ar,Argentina,AR,latin-america-caribbean
+at,Austria,AT,europe
+au,Australia,AU,africa-oceania
+be,Belgium,BE,europe
+bl,Saint Barthélemy,BL,latin-america-caribbean
+bo,Bolivia,BO,latin-america-caribbean
+bq,Caribbean Netherlands,BQ,latin-america-caribbean
+br,Brazil,BR,latin-america-caribbean
+bt,Bhutan,BT,south-central-asia
+ca,Canada,CA,north-america
+ch,Switzerland,CH,europe
+cl,Chile,CL,latin-america-caribbean
+cn,China,CN,east-southeast-asia
+co,Colombia,CO,latin-america-caribbean
+cz,Czechia,CZ,europe
+de,Germany,DE,europe
+dk,Denmark,DK,europe
+eg,Egypt,EG,africa-oceania
+es,Spain,ES,europe
+et,Ethiopia,ET,africa-oceania
+fi,Finland,FI,europe
+fr,France,FR,europe
+gb,United Kingdom,GB,europe
+gi,Gibraltar,GI,europe
+gr,Greece,GR,europe
+hk,Hong Kong,HK,east-southeast-asia
+id,Indonesia,ID,east-southeast-asia
+ie,Ireland,IE,europe
+in,India,IN,south-central-asia
+is,Iceland,IS,europe
+it,Italy,IT,europe
+jp,Japan,JP,east-southeast-asia
+ke,Kenya,KE,africa-oceania
+kr,South Korea,KR,east-southeast-asia
+ma,Morocco,MA,africa-oceania
+mx,Mexico,MX,latin-america-caribbean
+my,Malaysia,MY,east-southeast-asia
+nl,Netherlands,NL,europe
+no,Norway,NO,europe
+np,Nepal,NP,south-central-asia
+nz,New Zealand,NZ,africa-oceania
+pe,Peru,PE,latin-america-caribbean
+ph,Philippines,PH,east-southeast-asia
+pl,Poland,PL,europe
+pt,Portugal,PT,europe
+qa,Qatar,QA,middle-east
+sa,Saudi Arabia,SA,middle-east
+se,Sweden,SE,europe
+sg,Singapore,SG,east-southeast-asia
+sx,Sint Maarten,SX,latin-america-caribbean
+th,Thailand,TH,east-southeast-asia
+tr,Turkey,TR,europe
+tw,Taiwan,TW,east-southeast-asia
+us,United States,US,north-america
+za,South Africa,ZA,africa-oceania
